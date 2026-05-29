@@ -1,0 +1,1807 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlexWork Landing Page</title>
+
+    <!-- Bootstrap 5.3 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <style>
+      .effect {
+        transition: all 0.35s ease;
+        cursor: pointer;
+      }
+
+      .effect:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+      }
+
+      .effect-color {
+        transition: all 0.35s ease;
+        cursor: pointer;
+      }
+
+      .effect-color:hover {
+        transform: translateY(-10px) scale(1.02);
+        background-color: #7b7dfc !important;
+        box-shadow: 0 18px 40px rgba(123, 125, 252, 0.35);
+      }
+
+      .effect-color:hover i,
+      .effect-color:hover p,
+      .effect-color:hover h6,
+      .effect-color:hover h4,
+      .effect-color:hover small,
+      .effect-color:hover span,
+      .effect-color:hover a {
+        color: #fff !important;
+      }
+
+      /* =========================================
+     LARGE TABLETS & SMALL LAPTOPS
+  ========================================= */
+      @media (max-width: 1199px) {
+        h1 {
+          font-size: 56px !important;
+        }
+
+        h2 {
+          font-size: 42px !important;
+        }
+
+        .container {
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+      }
+
+      /* =========================================
+     TABLET VIEW
+  ========================================= */
+      @media (max-width: 991px) {
+        /* NAVBAR */
+        .navbar-collapse {
+          margin-top: 20px;
+        }
+
+        .navbar-nav {
+          text-align: center;
+          margin-bottom: 20px;
+        }
+
+        .navbar .d-flex.gap-3 {
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+
+        /* HERO SECTION */
+        h1 {
+          font-size: 48px !important;
+          text-align: center;
+        }
+
+        section p {
+          text-align: center;
+        }
+
+        .col-lg-6,
+        .col-lg-4,
+        .col-lg-8 {
+          text-align: center;
+        }
+
+        .d-inline-flex.align-items-center.gap-2 {
+          margin: auto;
+        }
+
+        .d-flex.align-items-center.mt-4 {
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+
+        /* BUTTONS */
+        .btn {
+          width: auto;
+        }
+
+        /* FLOATING FEEDBACK CARD */
+        .position-absolute.bg-white.shadow-lg {
+          position: relative !important;
+          left: 0 !important;
+          bottom: 0 !important;
+          width: 100% !important;
+          margin-top: 20px;
+        }
+
+        /* FLOATING IMAGE */
+        .position-absolute.start-50.translate-middle-x {
+          position: relative !important;
+          left: 0 !important;
+          bottom: 0 !important;
+          transform: none !important;
+          width: 100% !important;
+          margin-top: 30px;
+        }
+
+        /* CTA SECTION */
+        .row.align-items-center[style*="background: #7b7dfc"] {
+          padding: 40px 30px !important;
+          text-align: center;
+        }
+
+        /* TESTIMONIAL HEADER */
+        .d-flex.justify-content-between.align-items-center.mb-5 {
+          flex-direction: column;
+          gap: 20px;
+          align-items: center !important;
+          text-align: center;
+        }
+
+        /* WHO THIS IS FOR */
+        .col-lg-4 .d-flex.flex-column.gap-3 {
+          margin-bottom: 40px;
+        }
+      }
+
+      /* =========================================
+     MOBILE VIEW
+  ========================================= */
+      @media (max-width: 767px) {
+        /* GLOBAL */
+        body {
+          overflow-x: hidden;
+        }
+
+        .container {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+
+        section {
+          margin-top: 40px !important;
+        }
+
+        /* NAVBAR */
+        .navbar-brand {
+          font-size: 28px !important;
+        }
+
+        .navbar .btn {
+          width: 100%;
+        }
+
+        /* HERO */
+        h1 {
+          font-size: 36px !important;
+          line-height: 1.3 !important;
+        }
+
+        h2 {
+          font-size: 30px !important;
+          line-height: 1.3 !important;
+        }
+
+        p {
+          font-size: 15px !important;
+          line-height: 1.8 !important;
+        }
+
+        /* HERO USERS */
+        .d-flex.me-3 {
+          justify-content: center;
+        }
+
+        /* CARD IMAGES */
+        .card-img-top {
+          height: auto !important;
+        }
+
+        /* MONETIZE SECTION */
+        .bg-light.position-relative.overflow-hidden {
+          padding: 30px 20px !important;
+          border-radius: 24px !important;
+        }
+
+        /* FEATURE BOXES */
+        .col-md-6 .d-flex.align-items-start.gap-3 {
+          text-align: left;
+        }
+
+        /* BLUE CARD */
+        div[style*="background: #7b7dfc; min-height: 520px"] {
+          min-height: auto !important;
+          padding-bottom: 40px;
+        }
+
+        /* FLOATING TOP SMALL CARD */
+        div[style*="top: -18px; right: -18px"] {
+          top: 10px !important;
+          right: 10px !important;
+        }
+
+        /* FEEDBACK CARD */
+        .position-absolute.bg-white.shadow-lg {
+          width: 100% !important;
+        }
+
+        /* RIGHT FLOATING IMAGE */
+        .position-absolute.start-50.translate-middle-x img {
+          height: auto !important;
+        }
+
+        /* HIRING SECTION IMAGES */
+        .col-md-4.col-6,
+        .col-md-6 {
+          width: 100%;
+        }
+
+        /* TESTIMONIALS */
+        .effect-color {
+          padding: 24px !important;
+        }
+
+        /* CTA */
+        .row.align-items-center[style*="background: #7b7dfc"] {
+          padding: 30px 20px !important;
+          border-radius: 24px !important;
+        }
+
+        /* CTA BUTTONS */
+        .d-flex.gap-3.mt-5 {
+          flex-direction: column;
+        }
+
+        .d-flex.gap-3.mt-5 .btn {
+          width: 100%;
+        }
+      }
+
+      /* =========================================
+     MOBILE LANDSCAPE
+  ========================================= */
+      @media (max-width: 991px) and (orientation: landscape) {
+        h1 {
+          font-size: 42px !important;
+        }
+
+        h2 {
+          font-size: 34px !important;
+        }
+
+        .position-absolute.start-50.translate-middle-x {
+          width: 70% !important;
+          margin: auto;
+        }
+      }
+
+      /* =========================================
+     VERY SMALL DEVICES
+  ========================================= */
+      @media (max-width: 480px) {
+        h1 {
+          font-size: 30px !important;
+        }
+
+        h2 {
+          font-size: 24px !important;
+        }
+
+        p {
+          font-size: 14px !important;
+        }
+
+        .btn {
+          padding: 12px 18px !important;
+          font-size: 14px !important;
+        }
+
+        .rounded-5 {
+          border-radius: 20px !important;
+        }
+
+        .rounded-4 {
+          border-radius: 18px !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body
+    style="
+      font-family: Inter, sans-serif;
+      background: #ffffff;
+      color: #111827;
+      overflow-x: hidden;
+    "
+  >
+    <!-- ========================= -->
+    <!-- Navbar -->
+    <!-- ========================= -->
+
+    <nav class="navbar navbar-expand-lg bg-white py-4">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-2" href="#">
+          <span style="color: #6c63ff">flex</span
+          ><span style="color: #f6c200">work</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link fw-semibold text-dark px-3" href="#"
+                >Our Services</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link fw-semibold text-dark px-3" href="#"
+                >Who We Are</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link fw-semibold text-dark px-3" href="#"
+                >How We Work</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link fw-semibold text-dark px-3" href="#"
+                >Job Postings</a
+              >
+            </li>
+          </ul>
+
+          <div class="d-flex gap-3">
+            <button
+              class="btn"
+              style="
+                border: 1px solid #e5e7eb;
+                padding: 12px 24px;
+                border-radius: 14px;
+                font-weight: 600;
+              "
+            >
+              Log In <i class="bi bi-arrow-right"></i>
+            </button>
+
+            <button
+              class="btn"
+              style="
+                background: #f6c200;
+                padding: 12px 24px;
+                border-radius: 14px;
+                font-weight: 700;
+              "
+            >
+              Get Started <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ========================= -->
+    <!-- Hero -->
+    <!-- ========================= -->
+
+    <section>
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- Left -->
+          <div class="col-lg-6">
+            <div
+              class="d-inline-flex align-items-center gap-2"
+              style="
+                background: #f3f4ff;
+                padding: 12px 18px;
+                border-radius: 50px;
+                color: #6c63ff;
+                font-weight: 600;
+              "
+            >
+              <i class="bi bi-person-circle"></i>
+              Join 10,000+ Expert Panelists
+            </div>
+
+            <h1
+              class="fw-bold"
+              style="font-size: 72px; line-height: 1.1; margin-top: 30px"
+            >
+              Turn Your Expertise Into
+              <span style="color: #6c63ff">Income</span>
+            </h1>
+
+            <p
+              style="
+                font-size: 20px;
+                line-height: 1.9;
+                color: #6b7280;
+                margin-top: 28px;
+                max-width: 620px;
+              "
+            >
+              Join FlexWork as an Expert Interview Panelist and earn per session
+              by evaluating real candidates for leading companies.
+            </p>
+
+            <button
+              class="btn mt-4"
+              style="
+                background: #6c63ff;
+                color: white;
+                padding: 16px 30px;
+                border-radius: 16px;
+                font-weight: 600;
+              "
+            >
+              Apply As Interview Panelist
+              <i class="bi bi-arrow-right"></i>
+            </button>
+
+            <!-- Users -->
+            <div class="d-flex align-items-center mt-4">
+              <div class="d-flex me-3">
+                <img
+                  src="https://i.pravatar.cc/100?img=1"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    border: 3px solid #fff;
+                    margin-left: -10px;
+                  "
+                />
+
+                <img
+                  src="https://i.pravatar.cc/100?img=2"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    border: 3px solid #fff;
+                    margin-left: -10px;
+                  "
+                />
+
+                <img
+                  src="https://i.pravatar.cc/100?img=3"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    border: 3px solid #fff;
+                    margin-left: -10px;
+                  "
+                />
+
+                <img
+                  src="https://i.pravatar.cc/100?img=4"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    border: 3px solid #fff;
+                    margin-left: -10px;
+                  "
+                />
+              </div>
+
+              <p class="mb-0 text-secondary fw-semibold">
+                Join a growing network of expert panelists earning per interview
+                session
+              </p>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div class="col-lg-6">
+            <img
+              src="heroPage.png"
+              class="img-fluid"
+              style="
+                border-radius: 28px;
+                box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- Why Experts Join -->
+    <!-- ========================= -->
+
+    <section class="mt-5 bg-white">
+      <div class="container">
+        <!-- Heading -->
+        <div class="text-center mb-5">
+          <h2 class="fw-bold display-6 mb-3">
+            Why Experts Join FlexWork as Panelists
+          </h2>
+
+          <p
+            class="text-secondary fs-5 mx-auto"
+            style="max-width: 850px; line-height: 1.8"
+          >
+            Monetize your expertise by conducting structured interviews for
+            leading companies with complete flexibility and zero operational
+            hassle.
+          </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card border-0 shadow-lg rounded-4 h-100 p-3 effect">
+              <!-- Image Wrapper -->
+              <div class="position-relative">
+                <img
+                  src="setYourAvailibility.png"
+                  class="card-img-top rounded-4 object-fit-cover"
+                  style="height: 250px"
+                  alt="Set Your Availability"
+                />
+
+                <!-- Icon -->
+                <div
+                  class="position-absolute top-0 start-0 m-3 bg-white rounded-4 shadow-sm d-flex align-items-center justify-content-center"
+                  style="width: 60px; height: 60px"
+                >
+                  <i
+                    class="bi bi-calendar-check-fill"
+                    style="font-size: 28px; color: #7b7dfc"
+                  ></i>
+                </div>
+              </div>
+
+              <div class="card-body text-center">
+                <h4 class="fw-bold mb-3">Set Your Availability</h4>
+
+                <p class="text-secondary mb-0" style="line-height: 1.8">
+                  Pick your own slots and stay in control of your availability.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card border-0 shadow-lg rounded-4 h-100 p-3 effect">
+              <!-- Image Wrapper -->
+              <div class="position-relative">
+                <img
+                  src="interviewFromTopcompanies.png"
+                  class="card-img-top rounded-4 object-fit-cover"
+                  style="height: 250px"
+                  alt="Interview for Top Companies"
+                />
+
+                <!-- Icon -->
+                <div
+                  class="position-absolute top-0 start-0 m-3 bg-white rounded-4 shadow-sm d-flex align-items-center justify-content-center"
+                  style="width: 60px; height: 60px"
+                >
+                  <i
+                    class="bi bi-people-fill"
+                    style="font-size: 28px; color: #7b7dfc"
+                  ></i>
+                </div>
+              </div>
+
+              <div class="card-body text-center">
+                <h4 class="fw-bold mb-3">Interview for Top Companies</h4>
+
+                <p class="text-secondary mb-0" style="line-height: 1.8">
+                  Evaluate candidates for fast-growing startups and leading
+                  organizations.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card border-0 shadow-lg rounded-4 h-100 p-3 effect">
+              <!-- Image Wrapper -->
+              <div class="position-relative">
+                <img
+                  src="noHiringOverview.png"
+                  class="card-img-top rounded-4 object-fit-cover"
+                  style="height: 250px"
+                  alt="No Hiring Overhead"
+                />
+
+                <!-- Icon -->
+                <div
+                  class="position-absolute top-0 start-0 m-3 bg-white rounded-4 shadow-sm d-flex align-items-center justify-content-center"
+                  style="width: 60px; height: 60px"
+                >
+                  <i
+                    class="bi bi-currency-dollar"
+                    style="font-size: 28px; color: #7b7dfc"
+                  ></i>
+                </div>
+              </div>
+
+              <div class="card-body text-center">
+                <h4 class="fw-bold mb-3">No Hiring Overhead</h4>
+
+                <p class="text-secondary mb-0" style="line-height: 1.8">
+                  Focus only on constructive interviews. We manage logistics,
+                  scheduling, and coordination.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div
+          class="d-flex justify-content-center align-items-center gap-3 mt-5"
+        >
+          <button
+            class="btn bg-white border-0 rounded-circle shadow d-flex align-items-center justify-content-center"
+            style="width: 55px; height: 55px"
+          >
+            <i
+              class="bi bi-arrow-left"
+              style="font-size: 22px; color: #7b7dfc"
+            ></i>
+          </button>
+
+          <button
+            class="btn bg-white border-0 rounded-circle shadow d-flex align-items-center justify-content-center"
+            style="width: 55px; height: 55px"
+          >
+            <i
+              class="bi bi-arrow-right"
+              style="font-size: 22px; color: #7b7dfc"
+            ></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- Monetize Experience -->
+    <!-- ========================= -->
+
+    <section class="mt-5 bg-white">
+      <div class="container">
+        <div
+          class="bg-light position-relative overflow-hidden"
+          style="
+            border-radius: 40px;
+            padding: 30px 20px;
+            background: #f8f9ff !important;
+          "
+        >
+          <div class="row align-items-center g-5">
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6">
+              <!-- HEADING -->
+              <h2
+                class="fw-bold text-dark mb-4"
+                style="font-size: 58px; line-height: 1.15; letter-spacing: -1px"
+              >
+                Monetize Your Experience.
+                <br />
+                Not Just Your Time.
+              </h2>
+
+              <!-- DESCRIPTION -->
+              <p
+                class="text-secondary mb-5"
+                style="font-size: 18px; line-height: 1.9; max-width: 620px"
+              >
+                If you have unique domain expertise and interview experience,
+                FlexWork enables you to earn by conducting structured interviews
+                for companies, instead of spending hours building interviewers
+                or without cold outreach.
+              </p>
+
+              <!-- FEATURES -->
+              <div class="row g-4">
+                <!-- ITEM -->
+                <div class="col-md-6">
+                  <div class="d-flex align-items-start gap-3">
+                    <div
+                      class="d-flex align-items-center justify-content-center rounded-4"
+                      style="
+                        width: 58px;
+                        height: 58px;
+                        background: rgba(123, 125, 252, 0.12);
+                        color: #7b7dfc;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                      "
+                    >
+                      <i class="bi bi-wallet2"></i>
+                    </div>
+
+                    <div>
+                      <h5 class="fw-bold mb-2 fs-6">Consistent Earnings</h5>
+
+                      <p class="text-secondary mb-0" style="line-height: 1.7">
+                        Get paid regularly for every interview session you
+                        complete.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ITEM -->
+                <div class="col-md-6">
+                  <div class="d-flex align-items-start gap-3">
+                    <div
+                      class="d-flex align-items-center justify-content-center rounded-4"
+                      style="
+                        width: 58px;
+                        height: 58px;
+                        background: rgba(255, 107, 129, 0.12);
+                        color: #ff6b81;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                      "
+                    >
+                      <i class="bi bi-clock-history"></i>
+                    </div>
+
+                    <div>
+                      <h5 class="fw-bold mb-2 fs-6">
+                        Full Control of Your Time
+                      </h5>
+
+                      <p class="text-secondary mb-0" style="line-height: 1.7">
+                        Pick your own interview slots and work when it suits
+                        you.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ITEM -->
+                <div class="col-md-6">
+                  <div class="d-flex align-items-start gap-3">
+                    <div
+                      class="d-flex align-items-center justify-content-center rounded-4"
+                      style="
+                        width: 58px;
+                        height: 58px;
+                        background: rgba(34, 197, 94, 0.12);
+                        color: #22c55e;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                      "
+                    >
+                      <i class="bi bi-patch-check-fill"></i>
+                    </div>
+
+                    <div>
+                      <h5 class="fw-bold mb-2 fs-6">Verified Expert Profile</h5>
+
+                      <p class="text-secondary mb-0" style="line-height: 1.7">
+                        Get recognized with a premium panelist profile build
+                        credibility.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ITEM -->
+                <div class="col-md-6">
+                  <div class="d-flex align-items-start gap-3">
+                    <div
+                      class="d-flex align-items-center justify-content-center rounded-4"
+                      style="
+                        width: 58px;
+                        height: 58px;
+                        background: rgba(17, 24, 39, 0.08);
+                        color: #111827;
+                        font-size: 24px;
+                        flex-shrink: 0;
+                      "
+                    >
+                      <i class="bi bi-people-fill"></i>
+                    </div>
+
+                    <div>
+                      <h5 class="fw-bold mb-2 fs-6">Expert Panel Network</h5>
+
+                      <p class="text-secondary mb-0" style="line-height: 1.7">
+                        Be part of a trusted network of professionals evaluating
+                        top talent.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-6">
+              <div class="position-relative">
+                <!-- MAIN IMAGE -->
+                <img
+                  src="slotBooking.png"
+                  class="img-fluid w-100 rounded-5 shadow-lg"
+                  alt="Slot Booking"
+                />
+
+                <!-- TOP RIGHT SMALL CARD -->
+                <div
+                  class="position-absolute bg-white shadow-sm px-4 py-3"
+                  style="
+                    top: -18px;
+                    right: -18px;
+                    border-radius: 16px;
+                    z-index: 5;
+                  "
+                >
+                  <div
+                    class="fw-semibold text-dark"
+                    style="font-size: 13px; white-space: nowrap"
+                  >
+                    10 New Slots available
+                  </div>
+                </div>
+
+                <!-- FEEDBACK CARD -->
+                <div
+                  class="position-absolute bg-white shadow-lg"
+                  style="
+                    width: 235px;
+                    left: -45px;
+                    bottom: 55px;
+                    border-radius: 18px;
+                    overflow: hidden;
+                    z-index: 5;
+                  "
+                >
+                  <!-- HEADER -->
+                  <div
+                    class="px-3 py-2 text-white fw-semibold"
+                    style="background: #7b7dfc; font-size: 14px"
+                  >
+                    Feedback Form
+                  </div>
+
+                  <!-- BODY -->
+                  <div class="p-3">
+                    <!-- TOP TITLE -->
+                    <div
+                      class="d-flex justify-content-between align-items-start mb-3"
+                    >
+                      <div>
+                        <h6
+                          class="fw-semibold mb-1"
+                          style="font-size: 11px; color: #111827"
+                        >
+                          Candidate Evaluation
+                        </h6>
+
+                        <p
+                          class="mb-0 text-secondary"
+                          style="
+                            font-size: 9px;
+                            line-height: 1.5;
+                            max-width: 140px;
+                          "
+                        >
+                          Please rate technical skills, communication and
+                          problem solving.
+                        </p>
+                      </div>
+
+                      <!-- ICON -->
+                      <div
+                        class="d-flex align-items-center justify-content-center rounded-circle"
+                        style="
+                          width: 24px;
+                          height: 24px;
+                          background: rgba(34, 197, 94, 0.12);
+                          color: #22c55e;
+                          font-size: 12px;
+                        "
+                      >
+                        <i class="bi bi-check-lg"></i>
+                      </div>
+                    </div>
+
+                    <!-- TECHNICAL SKILLS -->
+                    <div class="mb-3">
+                      <small
+                        class="d-block mb-2"
+                        style="font-size: 9px; color: #6b7280"
+                      >
+                        Technical Skills
+                      </small>
+
+                      <div class="d-flex gap-2 flex-wrap">
+                        <span
+                          class="badge rounded-pill border bg-white text-secondary fw-medium"
+                          style="font-size: 8px; padding: 6px 10px"
+                        >
+                          React
+                        </span>
+
+                        <span
+                          class="badge rounded-pill border bg-white text-secondary fw-medium"
+                          style="font-size: 8px; padding: 6px 10px"
+                        >
+                          Resume
+                        </span>
+
+                        <span
+                          class="badge rounded-pill border bg-white text-secondary fw-medium"
+                          style="font-size: 8px; padding: 6px 10px"
+                        >
+                          Interview
+                        </span>
+                      </div>
+                    </div>
+
+                    <!-- CATEGORY -->
+                    <div
+                      class="d-flex justify-content-between align-items-center mb-3"
+                    >
+                      <small style="font-size: 9px; color: #6b7280">
+                        Communication
+                      </small>
+
+                      <div class="d-flex align-items-center gap-1">
+                        <span style="font-size: 8px; color: #111827">
+                          Average
+                        </span>
+
+                        <a
+                          href="#"
+                          class="text-decoration-none fw-semibold"
+                          style="font-size: 8px; color: #7b7dfc"
+                        >
+                          High
+                        </a>
+                      </div>
+                    </div>
+
+                    <!-- DROPDOWN -->
+                    <div
+                      class="border rounded-3 px-2 py-2 d-flex justify-content-between align-items-center mb-3"
+                      style="border-color: #ececf3 !important"
+                    >
+                      <small style="font-size: 9px; color: #6b7280">
+                        Problem Solving
+                      </small>
+
+                      <i
+                        class="bi bi-chevron-down"
+                        style="font-size: 9px; color: #9ca3af"
+                      ></i>
+                    </div>
+
+                    <!-- RATING -->
+                    <div class="mb-2">
+                      <small
+                        class="d-block mb-1"
+                        style="font-size: 9px; color: #6b7280"
+                      >
+                        Overall Rating
+                      </small>
+
+                      <div
+                        class="d-flex align-items-center gap-1 text-warning mb-2"
+                        style="font-size: 11px"
+                      >
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                      </div>
+
+                      <p
+                        class="mb-0 text-secondary"
+                        style="font-size: 9px; line-height: 1.5"
+                      >
+                        Overall problem solving approach and communication.
+                      </p>
+                    </div>
+
+                    <!-- FOOTER LINK -->
+                    <a
+                      href="#"
+                      class="text-decoration-none fw-semibold d-inline-block mt-3"
+                      style="color: #ff6b81; font-size: 10px"
+                    >
+                      Submit Feedback
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- Start Earning Section -->
+    <!-- ========================= -->
+
+    <section class="mt-5 bg-white">
+      <div class="container">
+        <!-- TOP SECTION -->
+        <div class="row g-4 align-items-stretch mt-5">
+          <!-- LEFT -->
+          <div class="col-lg-4">
+            <div class="h-100 d-flex flex-column justify-content-start pe-lg-3">
+              <h2
+                class="fw-bold text-dark mb-4"
+                style="font-size: 34px; line-height: 1.12; letter-spacing: -1px"
+              >
+                Start Earning as an Interview Panelist in
+                <br />
+                Just a Few Steps
+              </h2>
+
+              <p
+                class="text-secondary mb-0"
+                style="font-size: 17px; line-height: 1.9; max-width: 420px"
+              >
+                We take care of the process so you can focus on what you do
+                best: conducting interviews and sharing your expertise.
+              </p>
+            </div>
+          </div>
+
+          <!-- MIDDLE -->
+          <div class="col-lg-4">
+            <div
+              class="position-relative h-100 d-flex flex-column justify-content-start ps-4"
+            >
+              <!-- Vertical Line -->
+              <div
+                class="position-absolute"
+                style="
+                  width: 3px;
+                  background: #7b7dfc;
+                  color: #7b7dfc;
+
+                  left: 52px;
+                  top: 29px;
+                  height: calc(100% - 20%);
+                  border-radius: 20px;
+                  z-index: 1;
+                "
+              ></div>
+
+              <!-- STEP -->
+              <div
+                class="d-flex align-items-start gap-4 position-relative mb-5"
+              >
+                <div
+                  class="bg-white shadow-sm rounded-4 d-flex align-items-center justify-content-center"
+                  style="
+                    width: 58px;
+                    height: 58px;
+                    color: #7b7dfc;
+                    z-index: 2;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-patch-check-fill fs-5"></i>
+                </div>
+
+                <div>
+                  <h5 class="fw-bold mb-2">Apply & Get Verified</h5>
+
+                  <p
+                    class="text-secondary mb-0"
+                    style="line-height: 1.8; font-size: 15px; max-width: 300px"
+                  >
+                    Share your expertise and credentials with our onboarding
+                    team.
+                  </p>
+                </div>
+              </div>
+
+              <!-- STEP -->
+              <div
+                class="d-flex align-items-start gap-4 position-relative mb-5"
+              >
+                <div
+                  class="bg-white shadow-sm rounded-4 d-flex align-items-center justify-content-center"
+                  style="
+                    width: 58px;
+                    height: 58px;
+                    color: #7b7dfc;
+                    z-index: 2;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-heart-fill fs-5"></i>
+                </div>
+
+                <div>
+                  <h5 class="fw-bold mb-2">Get Matched</h5>
+
+                  <p
+                    class="text-secondary mb-0"
+                    style="line-height: 1.8; font-size: 15px; max-width: 300px"
+                  >
+                    Receive interview requests based on your specific skillset
+                    and availability.
+                  </p>
+                </div>
+              </div>
+
+              <!-- STEP -->
+              <div
+                class="d-flex align-items-start gap-4 position-relative mb-5"
+              >
+                <div
+                  class="bg-white shadow-sm rounded-4 d-flex align-items-center justify-content-center"
+                  style="
+                    width: 58px;
+                    height: 58px;
+                    color: #7b7dfc;
+                    z-index: 2;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-clipboard-check-fill fs-5"></i>
+                </div>
+
+                <div>
+                  <h5 class="fw-bold mb-2">Conduct Interviews</h5>
+
+                  <p
+                    class="text-secondary mb-0"
+                    style="line-height: 1.8; font-size: 15px; max-width: 300px"
+                  >
+                    Evaluate candidates using our structured evaluation
+                    frameworks.
+                  </p>
+                </div>
+              </div>
+
+              <!-- STEP -->
+              <div class="d-flex align-items-start gap-4 position-relative">
+                <div
+                  class="bg-white shadow-sm rounded-4 d-flex align-items-center justify-content-center"
+                  style="
+                    width: 58px;
+                    height: 58px;
+                    color: #7b7dfc;
+                    z-index: 2;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-cash-stack fs-5"></i>
+                </div>
+
+                <div>
+                  <h5 class="fw-bold mb-2">Earn Per Session</h5>
+
+                  <p
+                    class="text-secondary mb-0"
+                    style="line-height: 1.8; font-size: 15px; max-width: 300px"
+                  >
+                    Get paid transparently for every interview completed on the
+                    platform.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT -->
+          <div class="col-lg-4">
+            <div class="position-relative h-100">
+              <!-- BLUE CARD -->
+              <div
+                class="overflow-hidden rounded-4 text-white px-4 pt-4"
+                style="background: #7b7dfc; min-height: 520px"
+              >
+                <h2
+                  class="fw-bold mb-3"
+                  style="
+                    font-size: 30px;
+                    line-height: 1.15;
+                    letter-spacing: -0.5px;
+                  "
+                >
+                  Get Paid for What You Already Know
+                </h2>
+
+                <p
+                  class="mb-5"
+                  style="
+                    color: rgba(255, 255, 255, 0.82);
+                    line-height: 1.8;
+                    font-size: 15px;
+                  "
+                >
+                  Every interview you conduct adds value not just to companies,
+                  but to your income. No sourcing. No coordination. Just focus
+                  on evaluation.
+                </p>
+
+                <!-- STATS -->
+                <div class="row text-center">
+                  <div class="col-4">
+                    <h3 class="fw-bold mb-1" style="font-size: 34px">0%</h3>
+
+                    <small
+                      class="text-nowrap"
+                      style="color: rgba(255, 255, 255, 0.8); font-size: 12px"
+                    >
+                      Registration Fees
+                    </small>
+                  </div>
+
+                  <div class="col-4">
+                    <h3 class="fw-bold mb-1" style="font-size: 34px">100%</h3>
+
+                    <small
+                      class="text-nowrap"
+                      style="color: rgba(255, 255, 255, 0.8); font-size: 12px"
+                    >
+                      Focus on Evaluation
+                    </small>
+                  </div>
+
+                  <div class="col-4">
+                    <h3 class="fw-bold mb-1" style="font-size: 34px">24Hr</h3>
+
+                    <small
+                      class="text-nowrap"
+                      style="color: rgba(255, 255, 255, 0.8); font-size: 12px"
+                    >
+                      Onboarding Time
+                    </small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- FLOATING IMAGE -->
+              <div
+                class="position-absolute start-50 translate-middle-x"
+                style="bottom: -140px; width: 88%; z-index: 5"
+              >
+                <div
+                  class="bg-white shadow-lg overflow-hidden"
+                  style="border-radius: 28px"
+                >
+                  <img
+                    src="getPaid.png"
+                    class="img-fluid w-100"
+                    style="
+                      border-radius: 22px;
+                      object-fit: cover;
+                      height: 340px;
+                    "
+                    alt="Woman Holding Money"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOTTOM SECTION -->
+        <div class="row align-items-start g-5 mt-5">
+          <!-- LEFT -->
+          <div class="col-lg-4">
+            <h2
+              class="fw-bold text-dark mb-3"
+              style="font-size: 38px; line-height: 1.2"
+            >
+              Who This is For
+            </h2>
+
+            <p
+              class="text-secondary mb-5"
+              style="line-height: 1.9; max-width: 360px"
+            >
+              We are looking for seasoned professionals with a critical eye for
+              talent.
+            </p>
+
+            <!-- ITEMS -->
+            <div class="d-flex flex-column gap-3">
+              <!-- ITEM -->
+              <div
+                class="d-flex align-items-center gap-3"
+                style="
+                  background: #f5f6ff;
+                  border-radius: 18px;
+                  padding: 16px 20px;
+                "
+              >
+                <div
+                  class="d-flex align-items-center justify-content-center rounded-3"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    background: rgba(123, 125, 252, 0.12);
+                    color: #7b7dfc;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-award-fill"></i>
+                </div>
+
+                <span class="fw-semibold">
+                  Experienced professionals (3+ years)
+                </span>
+              </div>
+
+              <!-- ITEM -->
+              <div
+                class="d-flex align-items-center gap-3"
+                style="
+                  background: #f5f6ff;
+                  border-radius: 18px;
+                  padding: 16px 20px;
+                "
+              >
+                <div
+                  class="d-flex align-items-center justify-content-center rounded-3"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    background: rgba(123, 125, 252, 0.12);
+                    color: #7b7dfc;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-people-fill"></i>
+                </div>
+
+                <span class="fw-semibold"> Hiring managers / team leads </span>
+              </div>
+
+              <!-- ITEM -->
+              <div
+                class="d-flex align-items-center gap-3"
+                style="
+                  background: #f5f6ff;
+                  border-radius: 18px;
+                  padding: 16px 20px;
+                "
+              >
+                <div
+                  class="d-flex align-items-center justify-content-center rounded-3"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    background: rgba(123, 125, 252, 0.12);
+                    color: #7b7dfc;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-laptop-fill"></i>
+                </div>
+
+                <span class="fw-semibold"> Domain experts in IT / Non-IT </span>
+              </div>
+
+              <!-- ITEM -->
+              <div
+                class="d-flex align-items-center gap-3"
+                style="
+                  background: #f5f6ff;
+                  border-radius: 18px;
+                  padding: 16px 20px;
+                "
+              >
+                <div
+                  class="d-flex align-items-center justify-content-center rounded-3"
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    background: rgba(123, 125, 252, 0.12);
+                    color: #7b7dfc;
+                    flex-shrink: 0;
+                  "
+                >
+                  <i class="bi bi-briefcase-fill"></i>
+                </div>
+
+                <span class="fw-semibold"> Freelancers & consultants </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT -->
+          <div class="col-lg-8">
+            <h2
+              class="fw-bold text-dark mb-4"
+              style="font-size: 28px; line-height: 1.2"
+            >
+              We're Hiring panelists across
+            </h2>
+
+            <div class="row g-4">
+              <!-- CARD -->
+              <div class="col-md-4 col-6">
+                <div class="position-relative overflow-hidden rounded-5">
+                  <img
+                    src="aldens.png"
+                    class="img-fluid w-100"
+                    style="height: 200px; object-fit: cover"
+                    alt=""
+                  />
+
+                  <div
+                    class="position-absolute bottom-0 start-0 w-100 h-100"
+                    style="
+                      background: linear-gradient(
+                        to top,
+                        rgba(0, 0, 0, 0.8),
+                        transparent
+                      );
+                    "
+                  ></div>
+
+                  <!-- <h5
+                    class="position-absolute bottom-0 start-0 text-white fw-semibold m-4"
+                  >
+                    Sales
+                  </h5> -->
+                </div>
+              </div>
+
+              <!-- CARD -->
+              <div class="col-md-4 col-6">
+                <div class="position-relative overflow-hidden rounded-5">
+                  <img
+                    src="hr.png"
+                    class="img-fluid w-100"
+                    style="height: 200px; object-fit: cover"
+                    alt=""
+                  />
+
+                  <div
+                    class="position-absolute bottom-0 start-0 w-100 h-100"
+                    style="
+                      background: linear-gradient(
+                        to top,
+                        rgba(0, 0, 0, 0.8),
+                        transparent
+                      );
+                    "
+                  ></div>
+
+                  <!-- <h5
+                    class="position-absolute bottom-0 start-0 text-white fw-semibold m-4"
+                  >
+                    HR
+                  </h5> -->
+                </div>
+              </div>
+
+              <!-- CARD -->
+              <div class="col-md-4 col-6">
+                <div class="position-relative overflow-hidden rounded-5">
+                  <img
+                    src="marketing.png"
+                    class="img-fluid w-100"
+                    style="height: 200px; object-fit: cover"
+                    alt=""
+                  />
+
+                  <div
+                    class="position-absolute bottom-0 start-0 w-100 h-100"
+                    style="
+                      background: linear-gradient(
+                        to top,
+                        rgba(0, 0, 0, 0.8),
+                        transparent
+                      );
+                    "
+                  ></div>
+                </div>
+              </div>
+
+              <!-- CARD -->
+              <div class="col-md-6">
+                <div class="position-relative overflow-hidden rounded-5">
+                  <img
+                    src="digitalMarketing.png"
+                    class="img-fluid w-100"
+                    style="height: 220px; object-fit: cover"
+                    alt=""
+                  />
+
+                  <div
+                    class="position-absolute bottom-0 start-0 w-100 h-100"
+                    style="
+                      background: linear-gradient(
+                        to top,
+                        rgba(0, 0, 0, 0.8),
+                        transparent
+                      );
+                    "
+                  ></div>
+                </div>
+              </div>
+
+              <!-- CARD -->
+              <div class="col-md-6">
+                <div class="position-relative overflow-hidden rounded-5">
+                  <img
+                    src="development.png"
+                    class="img-fluid w-100"
+                    style="height: 220px; object-fit: cover"
+                    alt=""
+                  />
+
+                  <div
+                    class="position-absolute bottom-0 start-0 w-100 h-100"
+                    style="
+                      background: linear-gradient(
+                        to top,
+                        rgba(0, 0, 0, 0.8),
+                        transparent
+                      );
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- Testimonials -->
+    <!-- ========================= -->
+
+    <section class="mt-5 bg-white">
+      <div class="container">
+        <!-- TOP -->
+        <div class="d-flex justify-content-between align-items-center mb-5">
+          <!-- LEFT -->
+          <div class="d-flex align-items-center gap-3">
+            <!-- QUOTE ICON -->
+            <div
+              class="rounded-circle d-flex align-items-center justify-content-center text-white"
+              style="
+                width: 62px;
+                height: 62px;
+                background: #7b7dfc;
+                font-size: 24px;
+              "
+            >
+              <i class="bi bi-quote"></i>
+            </div>
+
+            <!-- TITLE -->
+            <h2
+              class="fw-bold mb-0"
+              style="font-size: 40px; letter-spacing: -0.5px"
+            >
+              What Our Panelists Are Saying
+            </h2>
+          </div>
+
+          <!-- ARROWS -->
+          <div class="d-flex align-items-center gap-4">
+            <button
+              class="btn border-0 shadow rounded-circle"
+              style="color: #111827; font-size: 28px"
+            >
+              <i class="bi bi-arrow-left"></i>
+            </button>
+
+            <button
+              class="btn border-0 shadow rounded-circle"
+              style="color: #111827; font-size: 28px"
+            >
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARDS -->
+        <div class="row g-4">
+          <!-- CARD 1 -->
+          <div class="col-lg-6">
+            <div
+              class="h-100 bg-white shadow effect-color"
+              style="border-radius: 24px; padding: 34px"
+            >
+              <!-- HEADING -->
+              <h4
+                class="fw-bold mb-3"
+                style="font-size: 22px; line-height: 1.5; color: #111827"
+              >
+                "Earning from my expertise has never been this simple"
+              </h4>
+
+              <!-- TEXT -->
+              <p
+                class="text-secondary mb-5"
+                style="line-height: 1.9; font-size: 15px; max-width: 95%"
+              >
+                FlexWork made it easy to start. I pick my slots, conduct
+                interviews, and get paid without worrying about coordination or
+                follow-ups. Best opportunity that fits my life.
+              </p>
+
+              <!-- PROFILE -->
+              <div class="d-flex align-items-center gap-3">
+                <img
+                  src="https://i.pravatar.cc/100?img=12"
+                  alt="Ankit Sharma"
+                  style="
+                    width: 52px;
+                    height: 52px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                />
+
+                <div>
+                  <h6 class="fw-bold mb-1" style="font-size: 15px">
+                    Ankit Sharma
+                  </h6>
+
+                  <p class="text-secondary mb-0" style="font-size: 13px">
+                    Senior Software Engineer
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="col-lg-6">
+            <div
+              class="h-100 bg-white shadow position-relative effect-color"
+              style="border-radius: 24px; padding: 34px"
+            >
+              <!-- HEADING -->
+              <h4
+                class="fw-bold mb-3"
+                style="font-size: 22px; line-height: 1.5; color: #111827"
+              >
+                "I love how flexible and structured everything is."
+              </h4>
+
+              <!-- TEXT -->
+              <p
+                class="text-secondary mb-5"
+                style="line-height: 1.9; font-size: 15px; max-width: 95%"
+              >
+                The dashboard is clean, interviews are well-organized, and
+                payments are consistent. I can take sessions whenever I'm free
+                and earn on the side without any stress.
+              </p>
+
+              <!-- PROFILE -->
+              <div class="d-flex align-items-center gap-3">
+                <img
+                  src="https://i.pravatar.cc/100?img=32"
+                  alt="Priya Menon"
+                  style="
+                    width: 52px;
+                    height: 52px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                />
+
+                <div>
+                  <h6 class="fw-bold mb-1" style="font-size: 15px">
+                    Priya Menon
+                  </h6>
+
+                  <p class="text-secondary mb-0" style="font-size: 13px">
+                    Product Manager @ Interview Panelist
+                  </p>
+                </div>
+              </div>
+
+              <!-- QUOTE BUBBLE -->
+              <div
+                class="position-absolute d-flex align-items-center justify-content-center text-white"
+                style="
+                  width: 54px;
+                  height: 54px;
+                  border-radius: 50%;
+                  background: #7b7dfc;
+                  right: 24px;
+                  bottom: 24px;
+                  font-size: 22px;
+                "
+              >
+                <i class="bi bi-quote"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- CTA -->
+    <!-- ========================= -->
+
+    <section class="mt-5">
+      <div class="container">
+        <div
+          class="row align-items-center"
+          style="
+            background: #7b7dfc;
+            padding: 60px;
+            border-radius: 36px;
+            color: #fff;
+          "
+        >
+          <!-- Left -->
+          <div class="col-lg-7">
+            <h2 class="fw-bold" style="font-size: 38px; line-height: 1.2">
+              Start Earning with Your Expertise Today
+            </h2>
+
+            <div class="d-flex gap-3 mt-5">
+              <button
+                class="btn"
+                style="
+                  background: #f6c200;
+                  padding: 14px 28px;
+                  border-radius: 14px;
+                  font-weight: 700;
+                "
+              >
+                Sign Up
+              </button>
+
+              <button class="btn btn-outline-light px-4 py-3 fw-semibold">
+                Apply As Panelist
+              </button>
+            </div>
+          </div>
+
+          <!-- Right -->
+          <div class="col-lg-5 text-center mt-4 mt-lg-0">
+            <img src="footerImage.png" class="img-fluid" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
